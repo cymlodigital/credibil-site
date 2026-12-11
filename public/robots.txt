@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://credibil.co.ao/sitemap.xml
